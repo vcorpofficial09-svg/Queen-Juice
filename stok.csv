@@ -1,0 +1,9 @@
+id_batch,id_bahan,nama_bahan,jumlah_stok,jumlah_waste,satuan,tgl_masuk,tgl_kadaluarsa,status_stok
+BTC-01,BHN-04,Stroberi Segar,1200,90,gram,2026-12-12,2026-12-16,Aktif
+BTC-02,BHN-03,Alpukat Mentega,2400,120,gram,2026-12-11,2026-12-16,Aktif
+BTC-03,BHN-02,Mangga Harum Manis,3500,100,gram,2026-12-13,2026-12-18,Aktif
+BTC-04,BHN-01,Jeruk Pontianak,5000,150,gram,2026-12-13,2026-12-19,Aktif
+BTC-05,BHN-08,Buah Naga Merah,0,50,gram,2026-12-10,2026-12-21,Stockout
+BTC-06,BHN-05,Susu Kental Manis,4000,0,ml,2026-11-25,2027-02-13,Aktif
+BTC-07,BHN-06,Sirup Gula Cair,3200,0,ml,2026-11-10,2027-03-15,Dead Stock
+BTC-08,BHN-07,Cup & Sedotan 16oz,350,2,pcs,2026-12-05,2027-12-15,Aktif

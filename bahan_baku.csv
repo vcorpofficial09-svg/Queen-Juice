@@ -1,0 +1,9 @@
+id_bahan,nama_bahan,satuan,harga_per_satuan,id_supplier
+BHN-01,Jeruk Pontianak,gram,28,SUP-01
+BHN-02,Mangga Harum Manis,gram,32,SUP-02
+BHN-03,Alpukat Mentega,gram,45,SUP-02
+BHN-04,Stroberi Segar,gram,65,SUP-02
+BHN-05,Susu Kental Manis,ml,35,SUP-03
+BHN-06,Sirup Gula Cair,ml,20,SUP-03
+BHN-07,Cup & Sedotan 16oz,pcs,950,SUP-03
+BHN-08,Buah Naga Merah,gram,25,SUP-01

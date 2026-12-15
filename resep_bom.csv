@@ -1,0 +1,17 @@
+id_produk,nama_produk,kategori,harga_jual,id_bahan,jumlah_kebutuhan
+P01,Jus Jeruk Ratu,Jus,15000,BHN-01,200
+P01,Jus Jeruk Ratu,Jus,15000,BHN-06,30
+P01,Jus Jeruk Ratu,Jus,15000,BHN-07,1
+P02,Jus Mangga Royal,Jus,18000,BHN-02,180
+P02,Jus Mangga Royal,Jus,18000,BHN-06,25
+P02,Jus Mangga Royal,Jus,18000,BHN-07,1
+P03,Alpukat Kocok Queen,Signature,22000,BHN-03,150
+P03,Alpukat Kocok Queen,Signature,22000,BHN-05,40
+P03,Alpukat Kocok Queen,Signature,22000,BHN-07,1
+P04,Stroberi Smoothie,Smoothie,20000,BHN-04,130
+P04,Stroberi Smoothie,Smoothie,20000,BHN-05,30
+P04,Stroberi Smoothie,Smoothie,20000,BHN-07,1
+P05,Dragon Fresh,Jus,16000,BHN-08,160
+P05,Dragon Fresh,Jus,16000,BHN-06,20
+P05,Dragon Fresh,Jus,16000,BHN-07,1
+P06,Extra Susu Kental,Topping,4000,BHN-05,30
